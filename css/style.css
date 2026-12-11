@@ -1344,3 +1344,68 @@ nav{ -webkit-backdrop-filter:saturate(1.5) blur(14px); backdrop-filter:saturate(
 .wa-toast :focus-visible{ outline:2px solid #78CC00; outline-offset:2px; }
 @media (max-width:640px){ .wa-toast{ bottom:88px; } }
 @media (prefers-reduced-motion:reduce){ .wa-toast, .wa-toast.show{ transition:none; } }
+
+/* ── 8. Páginas de servicio (/paginas-web, /chatbot-whatsapp, …) ────────────
+   Reutilizan nav, botones, FAQ y footer de la portada. Solo lo nuevo va aquí. */
+.nav-links a[aria-current="page"]{ color:var(--accent); }
+
+.svc-hero{ padding:140px 0 64px; border-bottom:1px solid var(--line); }
+@media (max-width:980px){ .svc-hero{ padding:112px 0 48px; } }
+.svc-hero-grid{ display:grid; grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr); gap:56px; align-items:start; }
+@media (max-width:900px){ .svc-hero-grid{ grid-template-columns:1fr; gap:36px; } }
+.svc-hero h1{ font-size:clamp(32px,4.6vw,56px); font-weight:800; line-height:1.05;
+  letter-spacing:-0.03em; margin:18px 0 20px; max-width:760px; }
+.svc-lede{ font-size:clamp(16px,1.6vw,18.5px); color:var(--muted); max-width:600px; }
+.svc-cta{ display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+
+.svc-facts{ background:var(--card); border:1px solid var(--line); border-radius:18px;
+  padding:6px 24px; box-shadow:var(--shadow-card); }
+.svc-facts > div{ padding:16px 0; border-bottom:1px dashed var(--line-strong); }
+.svc-facts > div:last-child{ border-bottom:none; }
+.svc-facts dt{ color:var(--muted-2); margin-bottom:5px; }
+.svc-facts dd{ font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:19px;
+  letter-spacing:-0.015em; line-height:1.25; }
+
+.svc-prose{ max-width:680px; }
+.svc-prose p{ font-size:16.5px; color:var(--ink); margin-bottom:14px; }
+.svc-prose p + p{ color:var(--muted); }
+
+.svc-cards, .svc-two, .svc-proj{ display:grid; gap:16px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.svc-cards{ grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); }
+.svc-proj{ grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); }
+@media (max-width:700px){ .svc-two{ grid-template-columns:1fr; } }
+
+.svc-card{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px;
+  display:block; text-decoration:none; color:inherit; }
+.svc-card h3{ font-size:19px; font-weight:700; letter-spacing:-0.018em; line-height:1.2; margin-bottom:10px; }
+.svc-card p{ color:var(--muted); font-size:14.5px; }
+.svc-card ul{ list-style:none; display:grid; gap:9px; }
+.svc-card li{ position:relative; padding-left:22px; font-size:14.5px; color:var(--muted); }
+.svc-card li::before{ content:''; position:absolute; left:0; top:.62em; width:10px; height:2px; background:var(--accent); }
+.svc-note{ margin-top:18px; max-width:680px; font-size:14.5px; color:var(--muted); }
+
+.svc-pj-tags{ display:block; color:var(--muted-2); margin-bottom:10px; }
+.svc-pj-go{ display:inline-block; margin-top:14px; color:var(--accent); }
+@media (hover:hover) and (pointer:fine){
+  a.svc-card{ transition:transform .25s var(--ease-out), box-shadow .25s var(--ease-out), border-color .25s var(--ease-out); }
+  a.svc-card:hover{ transform:translateY(-3px); border-color:var(--accent); box-shadow:var(--shadow-hover); }
+}
+.svc-other .mono{ color:var(--muted-2); display:block; margin-bottom:8px; }
+.svc-others{ grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); }
+
+.svc-steps{ list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+.svc-steps li{ border-top:2px solid var(--accent); padding-top:16px; }
+.svc-steps h3{ font-size:18px; font-weight:700; letter-spacing:-0.015em; margin:8px 0 8px; }
+.svc-steps p{ color:var(--muted); font-size:14.5px; }
+.svc-n{ color:var(--accent); }
+
+.svc-final{ background:var(--band-bg); color:var(--band-ink); text-align:left; }
+.svc-final + section{ border-top:none; }
+.svc-final-k{ color:var(--band-lit); letter-spacing:.12em; margin-bottom:12px; }
+.svc-final h2{ font-size:clamp(26px,3.6vw,42px); font-weight:800; letter-spacing:-0.028em;
+  line-height:1.08; max-width:720px; margin-bottom:14px; }
+.svc-final p:not(.svc-final-k){ color:var(--band-mute); max-width:560px; margin-bottom:26px; }
+.svc-final .btn-primary{ background:var(--band-ink); color:var(--band-bg); }
+@media (hover:hover) and (pointer:fine){
+  .svc-final .btn-primary:hover{ background:var(--band-lit); color:var(--band-bg); }
+}

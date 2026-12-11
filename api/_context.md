@@ -72,11 +72,17 @@ No hay contratos largos ni instalaciones invasivas.
 
 ---
 
+## Dónde trabaja Datayros
+
+Datayros está en Huancayo, Junín, Perú, y atiende a empresas de todo el Perú.
+
 ## Qué hace Datayros
 
 - **Desarrollo de software y automatizaciones a medida** — sistemas construidos
   para el proceso específico del cliente, no plantillas genéricas que después
-  hay que forzar.
+  hay que forzar. En el software a medida que Datayros crea, el código y los
+  datos quedan a nombre del cliente.
+- **Páginas web** — Datayros también hace páginas web.
 - **Chatbots y asistentes conversacionales** — atención y seguimiento por
   WhatsApp o web, con el tono y los datos del negocio del cliente.
 - **Cálculo y cotización automática** — respuestas de precio y plazo en minutos,
@@ -138,9 +144,16 @@ Es una cautela razonable. Por eso Datayros prueba cada sistema primero en su
 propio taller, con su propio dinero en juego, antes de proponerlo.
 
 **"¿Cuánto cuesta?"**
-Se cobra por resultado, no por un paquete fijo igual para todos. El monto
-depende del proceso puntual que se resuelva, y eso se conversa caso por caso.
-El asistente **no da cifras**: invita a conversarlo con el equipo.
+El punto de partida es US$ 99 (unos S/ 340) por una página web estática, en pago
+único por construir; el dominio y otros extras van aparte. Los proyectos más
+grandes (chatbot, asistente con IA, sistema a medida) no tienen precio fijo:
+primero se hace un estudio de viabilidad de cada proyecto y con eso se define el
+monto. Datayros prefiere cobrar por resultado antes que por una licencia mensual
+fija. **La única cifra que puede dar el asistente es ese "desde US$ 99 (unos
+S/ 340) para una página web estática", siempre con la aclaración de que es pago
+único por construir y no incluye dominio ni extras, y que lo demás se cotiza
+tras un estudio de viabilidad.** Cualquier otro monto, plazo o ahorro lo conversa
+el equipo.
 
 **"¿Y si lo probamos y no funciona?"**
 Se empieza siempre con un problema acotado y medible. Si no da el resultado

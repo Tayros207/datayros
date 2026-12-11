@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software a medida en Perú | Desarrollo de software | Datayros</title>
+<meta name="description" content="Software a medida para empresas de todo el Perú, hecho para tu proceso y no para una plantilla. Código y datos a nombre del cliente. Desde Huancayo.">
+<link rel="canonical" href="https://www.datayros.com/software-a-medida/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Datayros">
+<meta property="og:locale" content="es_PE">
+<meta property="og:title" content="Software a medida en Perú | Desarrollo de software | Datayros">
+<meta property="og:description" content="Software a medida para empresas de todo el Perú, hecho para tu proceso y no para una plantilla. Código y datos a nombre del cliente. Desde Huancayo.">
+<meta property="og:url" content="https://www.datayros.com/software-a-medida/">
+<meta property="og:image" content="https://www.datayros.com/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Software a medida en Perú | Desarrollo de software | Datayros">
+<meta name="twitter:description" content="Software a medida para empresas de todo el Perú, hecho para tu proceso y no para una plantilla. Código y datos a nombre del cliente. Desde Huancayo.">
+<meta name="twitter:image" content="https://www.datayros.com/img/og-image.png">
+
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#FAFAF7">
+
+<!-- El tema se decide ANTES de pintar para que no haya un parpadeo claro
+     al entrar de noche. De 19:00 a 06:59 la página va en tinta; el visitante
+     puede forzar el otro tema y su elección se recuerda. -->
+<script>
+(function(){
+  // Marca que el JS está vivo. El CSS solo esconde los bloques que va a
+  // revelar si existe esta clase, así que sin JS no se pierde nada.
+  document.documentElement.classList.add('js');
+  try{
+    var saved = localStorage.getItem('dy-theme');
+    var h = new Date().getHours();
+    var theme = saved || ((h >= 19 || h < 7) ? 'night' : 'day');
+    if(theme === 'night'){
+      document.documentElement.setAttribute('data-theme','night');
+      var m=document.querySelector('meta[name="theme-color"]');
+      if(m) m.setAttribute('content','#141310');
+    }
+  }catch(e){}
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Service",
+ "name": "Desarrollo de software a medida",
+ "serviceType": "Desarrollo de software a medida",
+ "provider": {
+  "@type": "Organization",
+  "name": "Datayros",
+  "url": "https://www.datayros.com/"
+ },
+ "areaServed": {
+  "@type": "Country",
+  "name": "Perú"
+ },
+ "url": "https://www.datayros.com/software-a-medida/",
+ "description": "Software a medida para empresas de todo el Perú, hecho para tu proceso y no para una plantilla. Código y datos a nombre del cliente. Desde Huancayo."
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Qué es el software a medida y en qué se diferencia de uno ya hecho?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Es un sistema construido para el proceso específico de tu empresa. Un programa genérico te obliga a forzar tu forma de trabajar para que encaje en la plantilla; el software a medida se adapta a ti. Desarrollamos software y automatizaciones a medida, no plantillas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto cuesta un software a medida en Perú?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No hay un precio fijo: depende del proceso y de las funciones que necesites. Primero hacemos un estudio de viabilidad de tu proyecto y con eso te damos el precio. Preferimos cobrar por resultado antes que por una licencia mensual fija."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Me conviene un software a medida o uno ya hecho?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Si una herramienta que ya existe resuelve tu proceso, úsala: es más barata. El software a medida conviene cuando tu proceso es particular y las plantillas te obligan a forzar tu forma de trabajar. En el diagnóstico te decimos con honestidad cuál de los dos te sirve."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Conviene contratar a un programador freelance o a una empresa de software?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Depende de qué tan importante sea el sistema para tu negocio. Un freelance suele costar menos y sirve para tareas puntuales, pero dependes de una sola persona. Una empresa da continuidad y acompañamiento. Sea quien sea, exige que el código y los datos queden a tu nombre y que el trabajo esté documentado. En Datayros el código y los datos quedan a nombre del cliente, y acompañamos el resultado: no entregamos y desaparecemos."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Quién es dueño del código y de los datos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En el software a medida que creamos, el código y los datos quedan a nombre del cliente. La información de tu empresa queda como memoria tuya: no se comparte con otros clientes ni se reutiliza para entrenar nada de Datayros."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto demora tenerlo funcionando?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Depende del alcance. Empezamos siempre con un problema acotado y medible, y un dolor operativo puede convertirse en un prototipo funcional en poco tiempo. Prometerte un plazo antes de hacer el diagnóstico sería inventarlo."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Para qué rubros trabajan?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nuestra especialidad es la industria gráfica, donde validamos las soluciones en Atlantis. También podemos evaluar procesos de minería, agroindustria, comercio exterior y empresas comerciales o industriales: son sectores donde se puede estudiar la aplicación, aunque todavía no los presentamos como casos probados."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Datayros",
+   "item": "https://www.datayros.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Software a medida",
+   "item": "https://www.datayros.com/software-a-medida/"
+  }
+ ]
+}
+</script>
+</head>
+<body class="svc-page">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/" class="logo" aria-label="Datayros — inicio">
+      <img class="logo-day" src="/img/datayros-logo-h.png" alt="Datayros" width="711" height="109">
+      <img class="logo-night" src="/img/datayros-logo-h-night.png" alt="Datayros" width="711" height="109">
+    </a>
+    <div class="nav-right">
+      <div class="nav-links"><a href="/">Inicio</a><a href="/paginas-web/">Páginas web</a><a href="/chatbot-whatsapp/">Chatbot de WhatsApp</a><a href="/software-a-medida/" aria-current="page">Software a medida</a><a href="/automatizacion-ia/">Automatización con IA</a></div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Cambiar entre tema claro y oscuro">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a href="#" class="btn btn-primary" data-whatsapp data-wa-msg="Hola Datayros, quiero evaluar un software a medida para mi empresa.">Hablemos <span class="arr">→</span></a>
+    </div>
+  </div>
+</nav>
+
+<main id="contenido">
+<header class="svc-hero">
+  <div class="wrap svc-hero-grid">
+    <div>
+      <div class="eyebrow">Software a medida · Todo el Perú</div>
+      <h1>Software a medida para empresas de todo el Perú, <span class="accent">hecho para tu proceso</span></h1>
+      <p class="svc-lede">Construimos sistemas para el proceso específico de tu empresa, no plantillas que después haya que forzar. Cada proyecto empieza con un estudio de viabilidad.</p>
+      <div class="svc-cta">
+        <a href="#" class="btn btn-primary" data-whatsapp data-wa-msg="Hola Datayros, quiero evaluar un software a medida para mi empresa.">Evaluar mi proyecto <span class="arr">→</span></a>
+        <a href="#preguntas" class="btn btn-ghost">Ver preguntas frecuentes</a>
+      </div>
+    </div>
+    <dl class="svc-facts"><div><dt class="mono">Precio</dt><dd>Tras un estudio de viabilidad</dd></div><div><dt class="mono">Código y datos</dt><dd>A nombre del cliente</dd></div><div><dt class="mono">Especialidad</dt><dd>Industria gráfica</dd></div><div><dt class="mono">Cobertura</dt><dd>Todo el Perú</dd></div></dl>
+  </div>
+</header>
+
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Cuál te conviene</div><h2>Software a medida o uno ya hecho</h2></div><div class="svc-two"><div class="svc-card"><h3>Usa uno ya hecho si…</h3><ul><li>Una herramienta existente resuelve tu proceso.</li><li>No necesitas que se adapte a tu forma de trabajar.</li><li>Quieres gastar menos.</li></ul></div><div class="svc-card"><h3>Conviene a medida si…</h3><ul><li>Tu proceso es particular y las plantillas te obligan a forzarlo.</li><li>Tu conocimiento clave vive en una o dos personas.</li><li>Dependes de pasar datos a mano entre sistemas.</li></ul></div></div><p class="svc-note">En el diagnóstico te decimos con honestidad cuál de los dos te sirve.</p></div></section><section><div class="wrap"><div class="section-head"><div class="eyebrow">Lo que construimos</div><h2>Software propio, funcionando</h2></div><div class="svc-proj"><a class="svc-card svc-pj" href="https://capaz-erp.vercel.app/" target="_blank" rel="noopener"><span class="mono svc-pj-tags">ERP · Multiempresa · Voz y agentes</span><h3>Capaz ERP</h3><p>ERP modular para la industria gráfica y publicitaria: se ve como un ERP de toda la vida y, por detrás, trabaja con agentes y voz — con una persona que aprueba.</p><span class="mono svc-pj-go">Ver el proyecto en vivo ↗</span></a><a class="svc-card svc-pj" href="https://cotizin.vercel.app" target="_blank" rel="noopener"><span class="mono svc-pj-tags">Cotizaciones · Costo real · Imprentas</span><h3>Cotizín</h3><p>Tu ayudante de taller: cotiza trabajos de impresión rápido, con el costo real de producción y sin perder margen.</p><span class="mono svc-pj-go">Ver el proyecto en vivo ↗</span></a><a class="svc-card svc-pj" href="https://levi-ai-seven.vercel.app/" target="_blank" rel="noopener"><span class="mono svc-pj-tags">Video con IA · Guion y escenas · Exporta MP4</span><h3>Levi AI</h3><p>De una idea, un prompt o un video existente a una pieza publicitaria editable: la IA arma el borrador, una persona lo revisa y lo exporta.</p><span class="mono svc-pj-go">Ver el proyecto en vivo ↗</span></a><a class="svc-card svc-pj" href="https://datairos-studio.vercel.app" target="_blank" rel="noopener"><span class="mono svc-pj-tags">Dielines · Packaging · Troquelado</span><h3>Datairos Studio</h3><p>Plantillas de troquel y empaques en digital, con asesoría de troquelado estructural: tu troquel bien hecho a la primera.</p><span class="mono svc-pj-go">Ver el proyecto en vivo ↗</span></a></div></div></section><section><div class="wrap"><div class="section-head"><div class="eyebrow">Sectores</div><h2>Industria gráfica primero</h2></div><div class="svc-prose"><p>Nuestra especialidad es la industria gráfica, donde validamos las soluciones en Atlantis, nuestro propio taller gráfico y de empaques, en operación real.</p><p>También podemos evaluar procesos de minería, agroindustria, comercio exterior y empresas comerciales o industriales. Son sectores donde se puede estudiar la aplicación; todavía no los presentamos como casos probados.</p></div></div></section><section><div class="wrap"><div class="section-head"><div class="eyebrow">Tu propiedad</div><h2>El código y los datos son tuyos</h2></div><div class="svc-prose"><p>En el software a medida que creamos, el código y los datos quedan a nombre del cliente. La información de tu empresa queda como memoria tuya: no se comparte con otros clientes ni se reutiliza para entrenar nada de Datayros.</p></div></div></section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Proceso</div><h2>Cómo trabajamos un software a medida</h2></div>
+    <ol class="svc-steps"><li><span class="mono svc-n">01</span><div><h3>Diagnóstico</h3><p>Una conversación, sin jerga técnica, sobre qué proceso quita más tiempo o genera más errores cada semana.</p></div></li><li><span class="mono svc-n">02</span><div><h3>Piloto interno</h3><p>Cuando aplica, validamos el enfoque primero en Atlantis, nuestro propio taller, antes de llevarlo a tu operación.</p></div></li><li><span class="mono svc-n">03</span><div><h3>Implementación</h3><p>El sistema se instala donde ya trabajas: WhatsApp, celular o computadora. No te pedimos cambiar de herramientas.</p></div></li><li><span class="mono svc-n">04</span><div><h3>Acompañamiento</h3><p>Medimos el resultado contigo y ajustamos. No entregamos y desaparecemos.</p></div></li></ol>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Preguntas frecuentes</div><h2>Lo que más nos preguntan</h2></div>
+    <div class="faq-list"><details class="faq-item"><summary>¿Qué es el software a medida y en qué se diferencia de uno ya hecho?<span class="plus">+</span></summary><div class="faq-a">Es un sistema construido para el proceso específico de tu empresa. Un programa genérico te obliga a forzar tu forma de trabajar para que encaje en la plantilla; el software a medida se adapta a ti. Desarrollamos software y automatizaciones a medida, no plantillas.</div></details><details class="faq-item"><summary>¿Cuánto cuesta un software a medida en Perú?<span class="plus">+</span></summary><div class="faq-a">No hay un precio fijo: depende del proceso y de las funciones que necesites. Primero hacemos un estudio de viabilidad de tu proyecto y con eso te damos el precio. Preferimos cobrar por resultado antes que por una licencia mensual fija.</div></details><details class="faq-item"><summary>¿Me conviene un software a medida o uno ya hecho?<span class="plus">+</span></summary><div class="faq-a">Si una herramienta que ya existe resuelve tu proceso, úsala: es más barata. El software a medida conviene cuando tu proceso es particular y las plantillas te obligan a forzar tu forma de trabajar. En el diagnóstico te decimos con honestidad cuál de los dos te sirve.</div></details><details class="faq-item"><summary>¿Conviene contratar a un programador freelance o a una empresa de software?<span class="plus">+</span></summary><div class="faq-a">Depende de qué tan importante sea el sistema para tu negocio. Un freelance suele costar menos y sirve para tareas puntuales, pero dependes de una sola persona. Una empresa da continuidad y acompañamiento. Sea quien sea, exige que el código y los datos queden a tu nombre y que el trabajo esté documentado. En Datayros el código y los datos quedan a nombre del cliente, y acompañamos el resultado: no entregamos y desaparecemos.</div></details><details class="faq-item"><summary>¿Quién es dueño del código y de los datos?<span class="plus">+</span></summary><div class="faq-a">En el software a medida que creamos, el código y los datos quedan a nombre del cliente. La información de tu empresa queda como memoria tuya: no se comparte con otros clientes ni se reutiliza para entrenar nada de Datayros.</div></details><details class="faq-item"><summary>¿Cuánto demora tenerlo funcionando?<span class="plus">+</span></summary><div class="faq-a">Depende del alcance. Empezamos siempre con un problema acotado y medible, y un dolor operativo puede convertirse en un prototipo funcional en poco tiempo. Prometerte un plazo antes de hacer el diagnóstico sería inventarlo.</div></details><details class="faq-item"><summary>¿Para qué rubros trabajan?<span class="plus">+</span></summary><div class="faq-a">Nuestra especialidad es la industria gráfica, donde validamos las soluciones en Atlantis. También podemos evaluar procesos de minería, agroindustria, comercio exterior y empresas comerciales o industriales: son sectores donde se puede estudiar la aplicación, aunque todavía no los presentamos como casos probados.</div></details></div>
+  </div>
+</section>
+
+<section class="svc-final">
+  <div class="wrap">
+    <p class="mono svc-final-k">Hablemos</p>
+    <h2>Cuéntanos qué proceso te quita más tiempo.</h2>
+    <p>Escríbenos por WhatsApp. Si es un proyecto más grande, empezamos con un estudio de viabilidad.</p>
+    <a href="#" class="btn btn-primary" data-whatsapp data-wa-msg="Hola Datayros, quiero evaluar un software a medida para mi empresa.">Evaluar mi proyecto <span class="arr">→</span></a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head tight"><div class="eyebrow">Otros servicios</div><h2>También hacemos</h2></div>
+    <div class="svc-cards svc-others"><a class="svc-card svc-other" href="/paginas-web/"><span class="mono">Servicio</span><h3>Páginas web</h3><span class="mono svc-pj-go">Ver →</span></a><a class="svc-card svc-other" href="/chatbot-whatsapp/"><span class="mono">Servicio</span><h3>Chatbot de WhatsApp</h3><span class="mono svc-pj-go">Ver →</span></a><a class="svc-card svc-other" href="/automatizacion-ia/"><span class="mono">Servicio</span><h3>Automatización con IA</h3><span class="mono svc-pj-go">Ver →</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo" aria-label="Datayros — inicio">
+          <img src="/img/datayros-logo-h-night.png" alt="Datayros" width="711" height="109">
+        </a>
+        <p class="footer-tag">Software a medida, páginas web y asistentes digitales con IA. Probados primero en Atlantis, nuestro propio taller.</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label mono">Contacto</p>
+        <a class="footer-line" href="#" data-whatsapp><span class="fl-arr" aria-hidden="true">→</span>+51 933 137 048</a>
+        <a class="footer-line" href="#" data-email><span class="fl-arr" aria-hidden="true">→</span>Escríbenos por correo</a>
+        <p class="footer-line is-text">Huancayo, Junín 12001, Perú</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-label mono">Servicios</p>
+        <div class="footer-links" role="navigation" aria-label="Servicios">
+          <a href="/paginas-web/"><span class="fl-arr" aria-hidden="true">→</span>Páginas web</a><a href="/chatbot-whatsapp/"><span class="fl-arr" aria-hidden="true">→</span>Chatbot de WhatsApp</a><a href="/software-a-medida/"><span class="fl-arr" aria-hidden="true">→</span>Software a medida</a><a href="/automatizacion-ia/"><span class="fl-arr" aria-hidden="true">→</span>Automatización con IA</a>
+          <a href="/"><span class="fl-arr" aria-hidden="true">→</span>Inicio</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Datayros</span><span class="dot" aria-hidden="true"></span>
+      <span>Hecho en Huancayo</span><span class="dot" aria-hidden="true"></span>
+      <span>Probado en Atlantis</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/js/service.js"></script>
+</body>
+</html>
