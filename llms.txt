@@ -13,3 +13,10 @@ Precio de referencia: páginas web estáticas desde US$ 99 (unos S/ 340), pago �
 
 ## General
 - [Inicio y preguntas frecuentes](https://www.datayros.com/): qué hacemos, proyectos y 29 preguntas frecuentes.
+
+## Guías
+- [Índice de guías](https://www.datayros.com/guias/): artículos prácticos para empresas peruanas.
+- [¿Cuánto cuesta un chatbot de WhatsApp en Perú?](https://www.datayros.com/guias/cuanto-cuesta-un-chatbot-de-whatsapp-en-peru/): de qué se compone el costo y qué pedir a un proveedor.
+- [WhatsApp Business o API oficial](https://www.datayros.com/guias/whatsapp-business-o-api-oficial/): cuándo basta cada una.
+- [Ley 29733 y WhatsApp](https://www.datayros.com/guias/ley-29733-whatsapp-y-datos-de-clientes/): protección de datos al atender clientes por chat (orientación general, no asesoría legal).
+- [Cotización automática para imprentas y talleres gráficos](https://www.datayros.com/guias/cotizacion-automatica-para-imprentas-y-talleres-graficos/): qué se automatiza y qué decide una persona.
