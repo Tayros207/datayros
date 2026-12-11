@@ -1,0 +1,15 @@
+# Datayros
+
+> Datayros es un laboratorio de tecnologías emergentes en Huancayo, Junín, Perú. Desarrolla software a medida, páginas web y asistentes digitales con inteligencia artificial (chatbots de WhatsApp, cotización y seguimiento de cobranza automáticos) para empresas de todo el Perú. Fundador: Moisés Escobar.
+
+Datos de contacto: WhatsApp +51 933 137 048 · datayros@gmail.com · Huancayo, Junín 12001, Perú. Idioma: español.
+Precio de referencia: páginas web estáticas desde US$ 99 (unos S/ 340), pago único por construir; dominio y extras aparte.
+
+## Servicios
+- [Páginas web](https://www.datayros.com/paginas-web/): páginas para empresas peruanas desde US$ 99, pago único.
+- [Chatbot de WhatsApp](https://www.datayros.com/chatbot-whatsapp/): asistente que atiende y responde clientes por WhatsApp.
+- [Software a medida](https://www.datayros.com/software-a-medida/): sistemas hechos para el proceso de cada empresa.
+- [Automatización con IA](https://www.datayros.com/automatizacion-ia/): agentes de IA que hacen la parte repetitiva del trabajo.
+
+## General
+- [Inicio y preguntas frecuentes](https://www.datayros.com/): qué hacemos, proyectos y 29 preguntas frecuentes.

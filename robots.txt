@@ -1,7 +1,47 @@
+# Datayros. Buscadores y asistentes de IA son bienvenidos al contenido público.
+# Cada bot nombrado tiene su propio grupo: un grupo propio no hereda las reglas de "*",
+# por eso repetimos los Disallow en cada uno.
+
 User-agent: *
 Allow: /
+Disallow: /docs/
+Disallow: /preview/
+Disallow: /knowledge/
+Disallow: /api/
 
-# Documentos de trabajo y borradores: no son contenido indexable.
+# Google: Googlebot y Google-Extended (Gemini). Google-Extended solo controla uso en IA.
+User-agent: Google-Extended
+Allow: /
+Disallow: /docs/
+Disallow: /preview/
+Disallow: /knowledge/
+Disallow: /api/
+
+# OpenAI: búsqueda de ChatGPT, navegación a pedido del usuario y entrenamiento.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+Allow: /
+Disallow: /docs/
+Disallow: /preview/
+Disallow: /knowledge/
+Disallow: /api/
+
+# Perplexity: índice de búsqueda y navegación a pedido del usuario.
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /docs/
+Disallow: /preview/
+Disallow: /knowledge/
+Disallow: /api/
+
+# Anthropic y otros.
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot-Extended
+Allow: /
 Disallow: /docs/
 Disallow: /preview/
 Disallow: /knowledge/

@@ -59,9 +59,16 @@
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
- "@type": "Organization",
+ "@type": ["Organization", "ProfessionalService"],
+ "@id": "https://www.datayros.com/#organization",
  "name": "Datayros",
+ "alternateName": "Datayros Perú",
  "url": "https://www.datayros.com/",
+ "email": "datayros@gmail.com",
+ "telephone": "+51-933-137-048",
+ "image": "https://www.datayros.com/img/og-image.png",
+ "knowsAbout": ["Software a medida", "Páginas web", "Chatbots de WhatsApp", "Automatización con inteligencia artificial", "Agentes de IA"],
+ "inLanguage": "es-PE",
  "logo": "https://www.datayros.com/img/datayros-logo-h.png",
  "description": "Software a medida, páginas web y asistentes digitales con inteligencia artificial que hacen la parte repetitiva del trabajo: atención por WhatsApp, cotización y seguimiento de cobranza.",
  "areaServed": {
@@ -70,7 +77,11 @@
  },
  "founder": {
   "@type": "Person",
-  "name": "Moisés Escobar"
+  "@id": "https://www.datayros.com/#fundador",
+  "name": "Moisés Escobar",
+  "jobTitle": "Fundador",
+  "image": "https://www.datayros.com/img/moises-escobar.jpg",
+  "worksFor": {"@id": "https://www.datayros.com/#organization"}
  },
  "address": {
   "@type": "PostalAddress",
