@@ -56,4 +56,4 @@ y añade las cabeceras de seguridad.
 
 Número de WhatsApp y correo viven en **un solo lugar**: las constantes de
 arriba de `js/main.js`. Formato del número: internacional, solo dígitos
-(`51933137048`) — con `+` o espacios, wa.me devuelve 404.
+(`51910209948`) — con `+` o espacios, wa.me devuelve 404.

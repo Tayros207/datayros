@@ -134,7 +134,7 @@ producto ganador.** Es la misma secuencia que defiende el documento
 
 Ninguno se puede resolver sin decisión de Moisés:
 
-1. ~~**Número de WhatsApp**~~ — ✅ resuelto: `51933137048` en `js/main.js`.
+1. ~~**Número de WhatsApp**~~ — ✅ resuelto: `51910209948` en `js/main.js`.
 2. **Dominio** — ¿registrado o hay que comprarlo? Aparece en `index.html`,
    `robots.txt` y `sitemap.xml`.
 3. ~~**Correo real**~~ — ✅ resuelto: `datayros@gmail.com` en `js/main.js`.

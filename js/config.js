@@ -14,7 +14,7 @@
 
    Se usan aquí (botones, formulario del hero) y en chat-widget.js. Un solo lugar.
 */
-export const WHATSAPP_NUMBER = "51933137048";
+export const WHATSAPP_NUMBER = "51910209948";
 export const WHATSAPP_MESSAGE =
   "Hola Datayros, me gustaría recibir más información sobre sus productos y servicios.";
 export const EMAIL = "datayros@gmail.com";
@@ -28,7 +28,7 @@ export const LINKEDIN_URL = ""; // TODO(Moisés): URL real del perfil.
    · Instalar Vercel Web Analytics (un script, cero LCP) para que todos estos
      cambios sean medibles. */
 
-/** El mismo número, legible: "+51 933 137 048". */
+/** El mismo número, legible: "+51 910 209 948". */
 export const WHATSAPP_DISPLAY = "+" + WHATSAPP_NUMBER.replace(/^(\d{2})(\d{3})(\d{3})(\d{3})$/, "$1 $2 $3 $4");
 
 /** Construye el enlace de WhatsApp. Si falta el número, devuelve null. */
